@@ -1,6 +1,6 @@
 # James Schmidt
 
-**Software developer at TriSphere Apps LLC** · Unreal Engine 5 · C++ · Simulation and developer tools
+**Co-Founder at TriSphere Apps LLC** · Unreal Engine 5 · C++ · Simulation and developer tools
 
 I build games and the tools I use to test them. My favorite bugs are the ones a player can feel before anyone can explain them. A skateboard loses too much speed at a pavement joint. A crowd stalls at a curb. A street runs smoothly on foot and hitches when you drive through it.
 
